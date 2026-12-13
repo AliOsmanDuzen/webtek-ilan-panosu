@@ -69,3 +69,19 @@ footer {
     margin-top: 2rem;
     text-align: center;
 }
+
+/* İlan ızgarası */
+#ilanlar {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+}
+
+.kart {
+    border: 1px solid var(--ana);
+    border-radius: 8px;
+    padding: 1rem;
+    background: var(--ana-acik);
+}
